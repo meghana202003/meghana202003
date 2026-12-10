@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Java Full Stack Development projects<br><br>👯 I’m looking to collaborate on Web Development and Java projects<br><br>🤝 I’m looking for help with advanced backend development and real-time applications<br><br>🌱 I’m currently learning Spring Boot, MySQL and REST APIs<br><br>💬 Ask me about Java, HTML, CSS, JavaScript and SQL<br><br>⚡ Fun fact: I enjoy creating responsive websites and full stack applications
+🔭 I’m currently working on Java Full Stack Development projects<br><br>👯 I’m looking to collaborate on Web Development and Java projects<br><br>🤝 I’m looking for help with advanced backend development and real-time applications<br><br>🌱 I’m currently learning Spring Boot, MySQL and REST APIs<br><br>💬 Ask me about Java, HTML, CSS, JavaScript and SQL<br><br>⚡ Fun fact: I enjoy creating responsive websites and full stack applications..
 
 
 ## 🌐 Socials:
